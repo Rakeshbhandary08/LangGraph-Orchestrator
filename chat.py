@@ -14,7 +14,6 @@ llm=ChatGroq(model="openai/gpt-oss-20b")
 
 #create the node(function)
 def chatBot(state:State):
-    print('\n\n Inside chatbot node',state)
     response=llm.invoke(state["messages"])
     return {"messages" : [response]}
 
